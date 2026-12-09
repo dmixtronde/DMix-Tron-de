@@ -1,4 +1,5 @@
 1.6.1.0
-https://github.com/dmixtronde/DMix-Tron-de/releases
+https://apps.microsoft.com/detail/9MXN4NS7HB6N
 https://www.dmix.io.vn/
 <b>Cập nhật mới:</b><br> - Tối ưu phần mềm. <br>- Đưa phần mềm lên Microsoft Store. <br>
+https://github.com/dmixtronde/DMix-Tron-de/releases
